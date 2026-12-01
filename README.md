@@ -27,7 +27,7 @@ every push to `main`.
   `publication_types` (`manuscript` while under review or in preparation; `paper-conference` or
   `article-journal` once published), `publication.name`, `abstract`, and `links`. Add `cite.bib` and a PDF
   to the same folder to get automatic Cite and PDF buttons.
-- **Paper status changes:** edit `publication.name` (e.g. "Under review at ICLR 2027" → "ICLR 2027") and
+- **Paper status changes:** edit `publication.name` (e.g. "Under review at ICASSP 2027" → "ICASSP 2027") and
   `publication_types`, and update the matching line in `data/authors/me.yaml` and `content/_index.md`.
 - **New project:** copy a folder under `content/projects/`, edit the front matter and summary.
 - **New CV:** replace `static/uploads/alfaj-uddin-ahmed-cv.pdf` (keep the filename, it is linked from the menu).

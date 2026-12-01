@@ -14,8 +14,7 @@ bio: |
   M.S. in Electrical and Computer Engineering at Purdue.
 
   My research asks how machine learning systems fail, and how to train and evaluate them so that those
-  failures become measurable and fixable. Current threads: failure-composition evaluation of large language
-  models on long-horizon tasks (under review at ICLR 2027), evidence-grounded training for vision-language
+  failures become measurable and fixable. Current threads: evidence-grounded training for vision-language
   models (manuscript in final preparation for CVPR 2027), moment-based spiking-to-analog interfaces for
   event cameras (under review at ICASSP 2027), and generative augmentation for pediatric fracture detection
   from radiographs.
@@ -53,7 +52,7 @@ links:
     label: X
 
 interests:
-  - Large Language Models and Long-Horizon Reasoning
+  - Large Language Models
   - Vision-Language Models, Grounding, and Hallucination
   - Evaluation and Failure-Mode Analysis
   - Generative AI and Diffusion Models
@@ -90,9 +89,7 @@ experience:
     org: Weldon School of Biomedical Engineering, Purdue University
     start: 2025-08-01
     summary: |
-      - **Long-horizon LLM execution** (under review at ICLR 2027): built an exact-simulator evaluation that separates correct responses from decision errors, state errors, token exhaustion, malformed outputs, and noncompliance; ran 800-sample reasoning-on/off grids on Qwen3 models served through vLLM on dual-GPU nodes with Clopper–Pearson and clustered uncertainty estimates. Reasoning mode collapsed move-selection errors from roughly 60% to 0% while leaving state-transcription errors unchanged; position labels cut Qwen3-4B state errors from 50.6% to 0.6%.
-      - Built the harness behind those results: 810 automated tests, SHA-256-pinned verbatim prompts, parser audits, token-budget controls, and resumable grid runners for unattended multi-day GPU sweeps.
-      - **Vision-language grounding** (manuscript in final preparation for CVPR 2027): characterized the "mirage" failure in which VLMs answer confidently from blank or unrelated images and evaluated TIDE across six VLMs with an image-aware judge; fine-tuned Qwen3-VL at 2B/4B/8B/32B with 4-bit QLoRA and traced an apparent scale trend to a projector co-scaling artifact.
+      - **Vision-language grounding** (manuscript in final preparation for CVPR 2027): characterized the "mirage" failure in which VLMs answer confidently from blank or unrelated images and evaluated TIDE across ten VLM families with an image-aware judge; fine-tuned Qwen3-VL at 2B/4B/8B/32B with 4-bit QLoRA and traced an apparent scale trend to a projector co-scaling artifact.
       - **Neuromorphic sensing interfaces** (under review at ICASSP 2027): showed that rate readout from leak-free spiking front-ends discards temporal information and proposed MoHI, a moment-based spiking-to-analog handoff equivariant to affine time warps.
       - **Dissertation**: designing a mask-conditional latent diffusion model in a VQ-VAE latent space with ControlNet-style conditioning on radiologist-delineated lesion masks for rare-lesion detection; IRB-approved clinical data collection with pediatric radiology collaborators at Riley Hospital for Children.
   - role: Software Engineer L2 — Backend and ML Infrastructure

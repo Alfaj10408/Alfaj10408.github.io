@@ -31,35 +31,18 @@ sections:
     id: research
     content:
       title: Research
-      subtitle: Four directions, one question
+      subtitle: Three directions, one question
       text: |-
         How do learned systems fail, and how should we train and evaluate them so that those failures become
         measurable and fixable? Each direction below pairs a precise failure characterization with a method
         that targets it.
       items:
-        - name: Failure Composition in Long-Horizon LLM Execution
-          description: |-
-            Benchmark accuracy hides *how* language models fail on multi-step tasks. An exact-simulator
-            evaluation separates decision errors, state errors, token exhaustion, malformed outputs, and
-            noncompliance. On the Qwen3 family, failure composition shifts with scale without a monotonic
-            law: smaller models choose wrong moves, larger models choose correct moves but misreport the
-            resulting state. Interventions redistribute failures rather than removing them. Under review at ICLR 2027.
-          icon: hero/cpu-chip
-          gradient: from-indigo-500 to-blue-500
-          status: active
-          topics:
-            - LLM evaluation
-            - Reasoning
-            - Qwen3 · vLLM
-          cta:
-            text: Read the summary
-            url: /publications/benchmark-score-failure-composition/
         - name: Evidence-Grounded Vision-Language Models
           description: |-
             Vision-language models answer confidently from blank or unrelated images, a failure we call
             *mirage*. TIDE pairs each question with its correct image, a blank image requiring refusal,
             and a same-domain wrong image requiring refusal, with a population-level guarantee that
-            image-blind predictors are suboptimal. Across six VLMs, blank-image mirage drops to zero and
+            image-blind predictors are suboptimal. Across ten VLM families, blank-image mirage drops to zero and
             out-of-domain variation narrows from 0.473 to 0.042. Manuscript in final preparation for CVPR 2027.
           icon: hero/eye
           gradient: from-teal-500 to-emerald-500
@@ -113,9 +96,7 @@ sections:
       title: How I work
       text: |-
         **Pre-registered decision gates.** Kill criteria are written before GPU budget is committed; seven
-        research directions have been retired this way. **Evaluation as infrastructure.** The LLM results
-        rest on a harness with 810 automated tests, SHA-256-pinned prompts, parser audits, token-budget
-        controls, and resumable grid runners for multi-day unattended sweeps. **Null results are reported.**
+        research directions have been retired this way. **Null results are reported.**
         An apparent scale-dependent trend across the Qwen3-VL ladder was traced to a projector co-scaling
         artifact and documented as such.
     design:

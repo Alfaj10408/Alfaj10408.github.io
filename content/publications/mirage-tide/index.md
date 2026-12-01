@@ -18,7 +18,7 @@ abstract: >-
   incorrect image from the same domain requiring refusal. Under stated assumptions, the population
   objective makes image-blind predictors suboptimal by at least log 3 nats and preserves optimal behavior
   on valid inputs; these guarantees concern the theoretical optimum rather than finite trained models.
-  Experiments evaluate six models spanning multiple architectures, including cross-attention, using LoRA
+  Experiments evaluate ten models spanning multiple architectures, including cross-attention, using LoRA
   training and an image-aware judge. TIDE reduces blank-image mirage to zero across all models, increases
   valid-image answering rates, and narrows between-model variation on unseen out-of-domain images from
   0.473 to 0.042. In-domain wrong-image mirage remains at 27.8–34.8%, and representation-level grounding
@@ -26,7 +26,7 @@ abstract: >-
 summary: >-
   Characterizes the "mirage" failure in which VLMs answer from blank or unrelated images, explains it as
   evidence starvation under cross-entropy training, and introduces TIDE, a training objective that
-  drives blank-image mirage to zero across six models.
+  drives blank-image mirage to zero across ten models.
 tags:
   - Vision-Language Models
   - Grounding
