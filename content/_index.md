@@ -45,8 +45,7 @@ sections:
             wrong image, where the target on the three counterfactuals is to decline. On a frozen
             held-out test, one fixed recipe lowers the invalid-evidence mirage rate on all 15 model–seed
             configurations over ten base models, from 0.450–0.882 to 0.029–0.181, and the reduction
-            transfers zero-shot to MMStar (0.380 to 0.052). arXiv preprint; manuscript in final
-            preparation for CVPR 2027.
+            transfers zero-shot to MMStar (0.380 to 0.052). arXiv preprint; under review at CVPR 2027.
           icon: hero/eye
           gradient: from-teal-500 to-emerald-500
           status: active

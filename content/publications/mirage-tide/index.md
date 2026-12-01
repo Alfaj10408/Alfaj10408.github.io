@@ -10,8 +10,8 @@ date: '2026-10-13'
 show_date: false
 publication_types: ['manuscript']
 publication:
-  name: 'arXiv preprint arXiv:2610.16465; manuscript in final preparation for CVPR 2027'
-  short_name: 'arXiv preprint; manuscript in final preparation for CVPR 2027'
+  name: 'arXiv preprint arXiv:2610.16465; under review at CVPR 2027'
+  short_name: 'arXiv preprint; under review at CVPR 2027'
 peer_reviewed: false
 abstract: >-
   Vision-language models answer questions about images they were never shown. Asadi et al. termed this
@@ -49,7 +49,6 @@ projects: []
 slides: ''
 ---
 
-**Status.** arXiv preprint ([arXiv:2610.16465](https://arxiv.org/abs/2610.16465)); manuscript in final
-preparation for CVPR 2027.
+**Status.** arXiv preprint ([arXiv:2610.16465](https://arxiv.org/abs/2610.16465)); under review at CVPR 2027.
 
 **Role.** First author.
