@@ -37,20 +37,23 @@ sections:
         measurable and fixable? Each direction below pairs a precise failure characterization with a method
         that targets it.
       items:
-        - name: Evidence-Grounded Vision-Language Models
+        - name: Teaching Vision-Language Models to Decline
           description: |-
-            Vision-language models answer confidently from blank or unrelated images, a failure we call
-            *mirage*. TIDE pairs each question with its correct image, a blank image requiring refusal,
-            and a same-domain wrong image requiring refusal, with a population-level guarantee that
-            image-blind predictors are suboptimal. Across ten VLM families, blank-image mirage drops to zero and
-            out-of-domain variation narrows from 0.473 to 0.042. Manuscript in final preparation for CVPR 2027.
+            Vision-language models answer questions about images they were never shown, a failure
+            termed *mirage*. TIDE (Training with Informative-Divergence Evidence) trains each question
+            with its valid image and with a blank image, an in-domain wrong image, and an out-of-domain
+            wrong image, where the target on the three counterfactuals is to decline. On a frozen
+            held-out test, one fixed recipe lowers the invalid-evidence mirage rate on all 15 model–seed
+            configurations over ten base models, from 0.450–0.882 to 0.029–0.181, and the reduction
+            transfers zero-shot to MMStar (0.380 to 0.052). arXiv preprint; manuscript in final
+            preparation for CVPR 2027.
           icon: hero/eye
           gradient: from-teal-500 to-emerald-500
           status: active
           topics:
             - VLM grounding
             - Abstention
-            - QLoRA at 2B–32B
+            - LoRA on ten base models
           cta:
             text: Read the summary
             url: /publications/mirage-tide/
@@ -97,8 +100,8 @@ sections:
       text: |-
         **Pre-registered decision gates.** Kill criteria are written before GPU budget is committed; seven
         research directions have been retired this way. **Null results are reported.**
-        An apparent scale-dependent trend across the Qwen3-VL ladder was traced to a projector co-scaling
-        artifact and documented as such.
+        In the TIDE ablations, random wrong images matched the structured hard negatives, and the paper
+        reports that result as it is.
     design:
       columns: '1'
 
